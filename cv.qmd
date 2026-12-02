@@ -4,7 +4,7 @@ title: "CV"
 
 ```{=html}
 <p class="section-note" style="margin-top:-1rem;">
-  Last updated July 2026.
+  Last updated December 2026.
 </p>
 
 <div class="about-links" style="margin-top:1.4rem; padding-top:0; border-top:none;">
